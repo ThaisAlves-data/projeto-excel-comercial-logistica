@@ -41,12 +41,12 @@ Consolidar bases operacionais de vendas e cadastro de produtos para:
 ## 🖼️ Visão Geral do Projeto
 
 ### 1. Dashboard Executivo e Monitoramento de Atrasos
-*(Arraste e so<img width="1283" height="337" alt="Captura de tela 2026-12-24 142657" src="https://github.com/user-attachments/assets/0b98a756-7af0-490f-ab1c-1460eb99671c" />
-lte aqui o print da aba Dashboard)*
+<img width="1283" height="337" alt="Captura de tela 2026-12-24 142657" src="https://github.com/user-attachments/assets/0b98a756-7af0-490f-ab1c-1460eb99671c" />
+
 
 ### 2. Laboratório de Funções Avançadas e Matrizes Dinâmicas
-*(Arraste e sol<img width="1225" height="90" alt="Captura de tela 2026-12-24 142754" src="https://github.com/user-attachments/assets/95347204-2247-4653-b106-4955d1717c06" />
-te aqui o print da aba Complemento Avançado)*
+<img width="1225" height="90" alt="Captura de tela 2026-12-24 142754" src="https://github.com/user-attachments/assets/95347204-2247-4653-b106-4955d1717c06" />
+
 
 ---
 
