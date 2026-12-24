@@ -2,7 +2,7 @@
 Dashboard executivo e análise comercial e logística no Excel Avançado.
 # 📦 Controle Comercial & Logística — Excel Avançado (Microsoft 365)
 
-Projeto prático de Análise de Dados desenvolvido no **Microsoft Excel**, simulando a gestão de pedidos, cruzamento de cadastro de produtos, controle de prazos de entrega (SLA) e monitoramento executivo por meio de dashboard interativo.
+Projeto prático de Análise de Dados desenvolvido no **Microsoft Excel**, simulando a gestão de pedidos,cruzamento de cadastro de produtos, controle de prazos de entrega (SLA) e monitoramento executivo por meio de dashboard interativo.
 
 ---
 
